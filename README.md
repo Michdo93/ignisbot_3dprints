@@ -1,3 +1,4 @@
 # ignisbot_3Dprints
+Get all the assmebly in OnShape online CAD platform. There you can edit them and change them as you please. You can also export them in different formats.
 
-Here you find the latest version of the 3D printable files exported form the OnShape assembly. Their units are in meters , that way in Blender they appear with the correct dimensions when using meters as scale, and in CUDA print software it rescales then correctly.
+Here you wil find the latest exports in meters.
