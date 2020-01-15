@@ -6,3 +6,8 @@ Get all the assembly in OnShape online CAD platform .
 There you can edit them and change them as you please. You can also export them in different formats.
 
 Here you will find the latest exported STL files in meters.
+
+
+
+![Render STL files](3DPrintFiles/render.png "Render 3Dprintable STL files")
+
